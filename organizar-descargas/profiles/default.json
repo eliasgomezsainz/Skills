@@ -1,0 +1,96 @@
+{
+  "name": "default",
+  "readme": "Perfil de ejemplo compartible. Personalízalo: cambia nombres, alias, sufijos y temas. Los temas se evalúan en el orden en que aparecen (ese orden es la prioridad). Las carpetas existentes de la raíz siempre ganan a la creación de carpetas nuevas por tipo.",
+  "review_dir": "_Revisar",
+  "conflict_dir": "_Revisar/Conflictos",
+  "classified_root": "Archivos sueltos clasificados",
+  "allow_create_dirs": true,
+  "partial_suffixes": [
+    "crdownload",
+    "part",
+    "opdownload",
+    "partial",
+    "download",
+    "tmp",
+    "timerange",
+    "ytdl_part"
+  ],
+  "categories": [
+    {
+      "name": "Audio",
+      "aliases": ["audio", "musica", "música", "sound"],
+      "suffixes": ["mp3", "wav", "flac", "m4a", "aac", "ogg", "opus", "wma", "aif", "aiff"]
+    },
+    {
+      "name": "Video",
+      "aliases": ["video", "vídeo", "videos", "vídeos"],
+      "suffixes": ["mp4", "mov", "m4v", "mkv", "avi", "webm", "mpg", "mpeg", "wmv", "flv"]
+    },
+    {
+      "name": "Imagen",
+      "aliases": ["imagen", "imagenes", "imágenes", "foto", "fotos", "image", "images"],
+      "suffixes": ["jpg", "jpeg", "png", "webp", "gif", "svg", "heic", "heif", "tif", "tiff", "bmp", "avif", "raw", "cr2", "nef"]
+    },
+    {
+      "name": "Documento",
+      "aliases": ["documentos", "docs", "documents", "pdf"],
+      "suffixes": ["pdf", "doc", "docx", "odt", "rtf", "pages", "ppt", "pptx", "odp", "key", "epub"]
+    },
+    {
+      "name": "Hoja de calculo",
+      "aliases": ["hojas de calculo", "hojas de cálculo", "sheets", "excel", "tablas"],
+      "suffixes": ["csv", "tsv", "xls", "xlsx", "ods", "numbers"]
+    },
+    {
+      "name": "Texto",
+      "aliases": ["texto", "notas", "notes", "text"],
+      "suffixes": ["txt", "md", "markdown", "rst", "log", "srt", "vtt", "ass"]
+    },
+    {
+      "name": "Datos",
+      "aliases": ["datos", "data", "config"],
+      "suffixes": ["json", "yaml", "yml", "toml", "ini", "cfg", "conf", "xml", "sql", "ipynb", "geojson"]
+    },
+    {
+      "name": "Correo",
+      "aliases": ["correo", "mail", "emails"],
+      "suffixes": ["eml", "msg", "mbox"]
+    },
+    {
+      "name": "Comprimido",
+      "aliases": ["comprimidos", "archivos", "zip", "compress"],
+      "suffixes": ["zip", "tar", "gz", "tgz", "bz2", "xz", "7z", "rar"]
+    },
+    {
+      "name": "Imagen de disco",
+      "aliases": ["iso", "discos"],
+      "suffixes": ["iso", "dmg", "img"]
+    }
+  ],
+  "themes": [
+    {
+      "name": "Capturas de pantalla",
+      "aliases": ["capturas", "screenshots", "screen shots"],
+      "category": "Imagen",
+      "tokens": ["captura de pantalla", "captura pantalla", "captura", "screenshot", "screen shot", "screenrecord", "grabacion de pantalla"]
+    },
+    {
+      "name": "Facturas",
+      "aliases": ["facturas", "invoices", "recibos", "justificantes"],
+      "category": "Documento",
+      "tokens": ["factura", "invoice", "recibo", "justificante", "receipt", "ticket"]
+    },
+    {
+      "name": "Transcripciones",
+      "aliases": ["transcripciones", "transcripts", "transcript"],
+      "category": "Texto",
+      "tokens": ["transcripcion", "transcript", "subtitulo", "whisper"]
+    },
+    {
+      "name": "Instaladores",
+      "aliases": ["instaladores", "installers"],
+      "category": "Imagen de disco",
+      "tokens": ["installer", "instalador", "setup", "uninstaller"]
+    }
+  ]
+}
