@@ -1,6 +1,11 @@
 ---
 name: organizar-descargas
-description: Ordena archivos sueltos del nivel raíz de cualquier carpeta (Descargas, Escritorio, carpetas de proyecto) mediante un plan declarativo revisable: primero generan un plan JSON editable, después se confirma y solo entonces se ejecuta ese plan exacto. Usa cuando se pida ordenar, clasificar o limpiar una carpeta con archivos mezclados sin borrar, sin renombrar y sin sobrescribir nada.
+description: >-
+  Ordena archivos sueltos del nivel raíz de cualquier carpeta (Descargas, Escritorio,
+  carpetas de proyecto) mediante un plan declarativo revisable: primero genera un
+  plan JSON editable, después se confirma y solo entonces se ejecuta ese plan exacto.
+  Usa cuando se pida ordenar, clasificar o limpiar una carpeta con archivos mezclados
+  sin borrar, sin renombrar y sin sobrescribir nada.
 ---
 
 # Organizar una carpeta con un plan revisable
